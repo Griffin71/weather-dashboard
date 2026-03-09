@@ -1,0 +1,52 @@
+# Weather Dashboard - Git Ignore
+
+## Environment Files
+.env
+.env.local
+.env.*.local
+
+## IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+## API Keys (Please don't commit actual keys)
+# If you accidentally commit your API key, revoke it immediately
+config.js.bak
+script.js.bak
+
+## Build Output (if using build tools)
+dist/
+build/
+*.min.js
+*.min.css
+
+## Log Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## System Files
+Thumbs.db
+$RECYCLE.BIN/
+
+## Temporary Files
+*.tmp
+*.temp
+.cache/
+
+## Testing
+coverage/
+.nyc_output/
+
+## Node Modules (if using npm packages locally)
+# node_modules/
+
+## Images (Optional - keep if you want to commit images)
+# images/*
+# !images/.gitkeep
+

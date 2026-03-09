@@ -1,0 +1,28 @@
+# Weather Dashboard - Images Folder
+
+This folder is reserved for local image assets. The project primarily uses:
+- FontAwesome CDN for icons
+- OpenWeatherMap CDN for weather icons
+- URL-based icon images (icons8.com)
+
+You can add custom images here if needed:
+- Custom background images
+- Additional weather icons
+- Logo variations
+- Screenshot files
+
+## Adding Local Images
+
+To add local images:
+1. Place images in this folder
+2. Reference them in HTML/CSS using relative paths:
+   ```html
+   <img src="images/your-image.png" alt="Description">
+   ```
+
+## Supported Image Formats
+- PNG (recommended for icons)
+- JPG/JPEG (for backgrounds)
+- SVG (for scalable graphics)
+- WebP (for optimized images)
+
