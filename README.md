@@ -67,16 +67,15 @@ Each outfit includes:
 
 ---
 
-## Screenshots
+## 📸 Screenshots
 
-| View | Description |
-|------|-------------|
-| ![Main Dashboard](https://via.placeholder.com/400x200/1a2332/4a90e2?text=Main+Dashboard) | Main weather dashboard |
-| ![Forecast](https://via.placeholder.com/400x200/1a2332/f39c12?text=5-Day+Forecast) | 5-day forecast view |
-| ![Outfit Suggestions](https://via.placeholder.com/400x200/1a2332/48bb78?text=Outfit+Suggestions) | Personalized outfit suggestions |
+| View | Preview | Description |
+|:----:|:-------:|:------------|
+| **Main Dashboard** | <img width="400" alt="dashboard" src="https://github.com/user-attachments/assets/56ff5f38-ac9b-47c4-aa6d-ae0751679356" /> | Main weather dashboard with current conditions |
+| **5-Day Forecast** | <img width="400" alt="forecast" src="https://github.com/user-attachments/assets/6efb6331-7c05-43cd-97e9-97f8f4430116" /> | Extended weather forecast for the next 5 days |
+| **Outfit Suggestions** | <img width="400" alt="outfit" src="https://github.com/user-attachments/assets/f8a2cff5-3bfe-4cd6-8b3f-cb7f8c2a2a3f" /> | Personalized clothing recommendations |
 
 ---
-
 ## Demo
 
 Open `index.html` in your browser to see the dashboard in action.
@@ -95,7 +94,7 @@ Open `index.html` in your browser to see the dashboard in action.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/kabelskg/weather-dashboard.git
+   git clone https://github.com/Griffin71/weather-dashboard.git
    cd weather-dashboard
    ```
 
@@ -234,7 +233,7 @@ See the [LICENSE](LICENSE) file for details.
 |-------|---------|
 | **Name** | Kabelo Kgosana |
 | **Location** | Pretoria, South Africa |
-| **GitHub** | [github.com/kabelskg](# 🌤️ Weather Dashboard
+| **GitHub** | [github.com/Griffin71](# 🌤️ Weather Dashboard
 
 A modern, responsive weather dashboard with real-time weather data, 5-day forecasts, interactive charts, and personalized outfit suggestions based on gender and age.
 
@@ -464,6 +463,23 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
+## 👔 Personalized Outfit Suggestions
+
+The website provides **gender and age-specific outfit recommendations** based on current weather conditions!
+
+> 💡 **Outfit Suggestion Concept:** Special thanks to **Mpho Mabjaia** for the innovative idea of personalized weather-based clothing recommendations.
+
+#### Demographic Options
+| Category | Options |
+|----------|---------|
+| **Gender** | Male, Female, Other/Unisex |
+| **Age Groups** | Young Adult (Under 30), Adult (30-54), Senior (55+) |
+
+#### Features
+- **Weather-Based Categories**: Hot, Warm, Mild, Cool, Cold, and Rainy
+- **Shopping Links**: Direct Takealot links for each outfit item
+- **Visual Images**: Background images matching outfit styles
+- **Personalized Logic**: Recommendations tailored to gender and age demographics
 ## Developer Info
 
 | Field | Details |
@@ -481,8 +497,4 @@ See the [LICENSE](LICENSE) file for details.
  |
 
 ---
-
-<p align="center">
-  Made with ❤️ by <strong>Kabelo Kgosana</strong>
-</p>
 
